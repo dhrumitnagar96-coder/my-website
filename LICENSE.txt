@@ -1,0 +1,19 @@
+Agentic Portfolio - Template Licence
+
+Copyright (c) 2026 Mohammad Hassim. All rights reserved.
+
+The buyer may:
+- use and modify this template for their own portfolio or a client's portfolio;
+- publish the finished website.
+
+The buyer may not:
+- resell, redistribute, share or publish the template or its source code as a
+  template or product, changed or unchanged.
+
+The template is provided "as is", without warranty of any kind.
+
+The sample name, companies, projects and numbers are made-up placeholders.
+Replace all of them with your own true details before you publish.
+
+Google Fonts (Anton, Manrope, Caveat) remain under their own licences.
+The sound files in assets/sfx are CC0 (public domain).
