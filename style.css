@@ -22,7 +22,7 @@ h3{font-size:15px;letter-spacing:.06em;margin-bottom:16px}
 .link:hover{color:var(--red)}
 .btn{display:inline-flex;gap:28px;align-items:center;background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:13px 20px;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
-.logo{font:400 22px var(--head);letter-spacing:.02em}.logo i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:3px}
+.logo{font:400 22px var(--head);letter-spacing:.02em;display:inline-flex;align-items:center}.logo__mark{height:46px;width:auto;margin-right:10px}.logo i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:3px}
 .loader{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;font:400 64px var(--head);color:#3a3d52;transition:opacity .5s,visibility .5s}
 .loader.done{opacity:0;visibility:hidden}
 
